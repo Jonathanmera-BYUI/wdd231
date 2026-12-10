@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore job opportunities, search positions, and find your next career opportunity with JobTrack.">
+    <meta name="author" content="Jonathan Mera">
+
+    <title>Opportunities | JobTrack</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <script src="scripts/main.js" type="module"></script>
+    <script src="scripts/opportunities.js" type="module"></script>
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <aside class="sidebar" id="sidebar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">J</span>
+                <span>JobTrack</span>
+            </a>
+
+            <nav class="sidebar-nav" aria-label="Main navigation">
+
+                <p class="nav-label">WORKSPACE</p>
+
+                <a href="index.html" class="nav-link">
+                    <span class="nav-icon">▦</span>
+                    Dashboard
+                </a>
+
+                <a href="opportunities.html" class="nav-link active" aria-current="page">
+                    <span class="nav-icon">⌕</span>
+                    Opportunities
+                </a>
+
+                <a href="applications.html" class="nav-link">
+                    <span class="nav-icon">▤</span>
+                    My Applications
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Stay organized.</p>
+                <p>Build your future.</p>
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <button
+                    class="menu-button"
+                    id="menuButton"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="sidebar">
+                    ☰
+                </button>
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-divider">/</span>
+                    <strong>Opportunities</strong>
+                </div>
+
+                <div class="topbar-user">
+                    <div class="user-avatar" aria-label="User profile">
+                        JM
+                    </div>
+                </div>
+
+            </header>
+
+            <section class="dashboard-content">
+
+                <div class="page-heading">
+
+                    <div>
+                        <p class="eyebrow">FIND YOUR NEXT ROLE</p>
+
+                        <h1>Job Opportunities</h1>
+
+                        <p class="page-description">
+                            Discover positions that match your skills and career goals.
+                        </p>
+                    </div>
+
+                </div>
+
+                <section class="search-panel" aria-label="Search job opportunities">
+
+                    <form id="searchForm" class="search-form">
+
+                        <div class="search-field">
+                            <label for="jobSearch">Search jobs</label>
+
+                            <input
+                                type="search"
+                                id="jobSearch"
+                                name="search"
+                                placeholder="Job title, company, or keyword">
+                        </div>
+
+                        <div class="search-field">
+                            <label for="locationFilter">Location</label>
+
+                            <input
+                                type="search"
+                                id="locationFilter"
+                                name="location"
+                                placeholder="City or country">
+                        </div>
+
+                        <div class="search-field">
+                            <label for="typeFilter">Job Type</label>
+
+                            <select id="typeFilter" name="type">
+                                <option value="">All types</option>
+                                <option value="Full-time">Full-time</option>
+                                <option value="Part-time">Part-time</option>
+                                <option value="Remote">Remote</option>
+                                <option value="Internship">Internship</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="button button-primary">
+                            Search
+                        </button>
+
+                    </form>
+
+                </section>
+
+                <section class="opportunities-section">
+
+                    <div class="results-header">
+
+                        <div>
+                            <h2>Available Positions</h2>
+
+                            <p class="results-description">
+                                <span id="jobResultsCount">0</span>
+                                opportunities found
+                            </p>
+                        </div>
+
+                        <div class="sort-field">
+                            <label for="sortJobs">Sort by</label>
+
+                            <select id="sortJobs" name="sort">
+                                <option value="recent">Most recent</option>
+                                <option value="company">Company name</option>
+                                <option value="title">Job title</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="jobs-grid" id="jobsContainer">
+
+                        <div class="loading-state">
+                            <p>Loading opportunities...</p>
+                        </div>
+
+                    </div>
+
+                    <p class="empty-state hidden" id="noJobsMessage">
+                        No opportunities match your search.
+                        Try adjusting your filters.
+                    </p>
+
+                </section>
+
+            </section>
+
+            <footer class="site-footer">
+                <p>
+                    © <span id="currentYear">2026</span>
+                    JobTrack. Your career journey, organized.
+                </p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <dialog class="job-modal" id="jobModal">
+
+        <div class="modal-header">
+
+            <div>
+                <p class="eyebrow">JOB DETAILS</p>
+
+                <h2 id="modalJobTitle">Job Title</h2>
+
+                <p id="modalCompanyName">Company Name</p>
+            </div>
+
+            <button
+                type="button"
+                class="modal-close"
+                id="closeModal"
+                aria-label="Close job details">
+                ×
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <p id="modalJobLocation"></p>
+
+            <p id="modalJobType"></p>
+
+            <p id="modalJobDescription"></p>
+
+        </div>
+
+        <div class="modal-actions">
+
+            <button
+                type="button"
+                class="button button-secondary"
+                id="saveJobButton">
+                Save Job
+            </button>
+
+            <button
+                type="button"
+                class="button button-primary"
+                id="applyJobButton">
+                Apply Now
+            </button>
+
+            <a
+                class="button button-secondary"
+                id="viewLinkedInButton"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer">
+                View on LinkedIn
+            </a>
+
+        </div>
+
+    </dialog>
+
+</body>
+</html>

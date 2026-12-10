@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Track your job applications and manage your career progress with the JobTrack application management board.">
+    <meta name="author" content="Jonathan Mera">
+
+    <title>My Applications | JobTrack</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <script src="scripts/main.js" type="module"></script>
+    <script src="scripts/applications.js" type="module"></script>
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="logo">
+        <span class="logo-icon">J</span>
+        <span>JobTrack</span>
+        </a>
+
+        <nav class="sidebar-nav" aria-label="Main navigation">
+
+        <p class="nav-label">WORKSPACE</p>
+
+        <a href="index.html" class="nav-link">
+            <span class="nav-icon">▦</span>
+            Dashboard
+        </a>
+
+        <a href="opportunities.html" class="nav-link">
+            <span class="nav-icon">⌕</span>
+            Opportunities
+        </a>
+
+        <a href="applications.html" class="nav-link active" aria-current="page">
+            <span class="nav-icon">▤</span>
+            My Applications
+        </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+        <p>Stay organized.</p>
+        <p>Build your future.</p>
+        </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+        <header class="topbar">
+
+        <button
+            class="menu-button"
+            id="menuButton"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="sidebar">
+            ☰
+        </button>
+
+        <div class="breadcrumb">
+            <span>Workspace</span>
+            <span class="breadcrumb-divider">/</span>
+            <strong>My Applications</strong>
+        </div>
+
+        <div class="topbar-user">
+            <div class="user-avatar" aria-label="User profile">
+                JM
+            </div>
+        </div>
+
+        </header>
+
+        <section class="dashboard-content">
+
+        <!-- Page Heading -->
+        <div class="page-heading">
+
+            <div>
+                <p class="eyebrow">MANAGE YOUR CAREER</p>
+                <h1>My Applications</h1>
+                <p class="page-description">
+                    Organize your applications and keep track of every opportunity.
+                </p>
+            </div>
+
+            <button type="button" class="button button-primary" id="addApplicationButton">
+                + Add Application
+            </button>
+
+        </div>
+
+        <!-- Application Summary -->
+        <section class="stats-grid" aria-label="Application summary">
+
+            <article class="stat-card">
+                <div class="stat-card-header">
+                    <span class="stat-label">Applied</span>
+                    <span class="stat-icon">↗</span>
+                </div>
+
+                <p class="stat-value" id="kanbanAppliedCount">0</p>
+                <p class="stat-description">Applications submitted</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-card-header">
+                    <span class="stat-label">Interviews</span>
+                    <span class="stat-icon">✓</span>
+                </div>
+
+                <p class="stat-value" id="kanbanInterviewCount">0</p>
+                <p class="stat-description">Interview stage</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-card-header">
+                    <span class="stat-label">Offers</span>
+                    <span class="stat-icon">★</span>
+                </div>
+
+                <p class="stat-value" id="kanbanOfferCount">0</p>
+                <p class="stat-description">Offers received</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-card-header">
+                    <span class="stat-label">Rejected</span>
+                    <span class="stat-icon">—</span>
+                </div>
+
+                <p class="stat-value" id="kanbanRejectedCount">0</p>
+                <p class="stat-description">Closed applications</p>
+            </article>
+
+        </section>
+
+        <!-- Kanban Board -->
+        <section class="kanban-section">
+
+            <div class="kanban-heading">
+                <div>
+                    <h2>Application Board</h2>
+                    <p class="page-description">
+                        Follow your applications through each recruitment stage.
+                    </p>
+                </div>
+            </div>
+
+            <div class="kanban-board" id="kanbanBoard">
+
+                <!-- Saved -->
+                <section class="kanban-column" data-status="Saved">
+
+                    <div class="kanban-column-header">
+                        <h3>Saved</h3>
+                        <span class="kanban-count" id="savedColumnCount">0</span>
+                    </div>
+
+                    <div class="kanban-cards" id="savedColumn">
+                        <p class="kanban-empty">No saved jobs yet.</p>
+                    </div>
+
+                </section>
+
+                <!-- Applied -->
+                <section class="kanban-column" data-status="Applied">
+
+                    <div class="kanban-column-header">
+                        <h3>Applied</h3>
+                        <span class="kanban-count" id="appliedColumnCount">0</span>
+                    </div>
+
+                    <div class="kanban-cards" id="appliedColumn">
+                        <p class="kanban-empty">No applications yet.</p>
+                    </div>
+
+                </section>
+
+                <!-- Interview -->
+                <section class="kanban-column" data-status="Interview">
+
+                    <div class="kanban-column-header">
+                        <h3>Interview</h3>
+                        <span class="kanban-count" id="interviewColumnCount">0</span>
+                    </div>
+
+                    <div class="kanban-cards" id="interviewColumn">
+                        <p class="kanban-empty">No interviews yet.</p>
+                    </div>
+
+                </section>
+
+                <!-- Offer -->
+                <section class="kanban-column" data-status="Offer">
+
+                    <div class="kanban-column-header">
+                        <h3>Offer</h3>
+                        <span class="kanban-count" id="offerColumnCount">0</span>
+                    </div>
+
+                    <div class="kanban-cards" id="offerColumn">
+                        <p class="kanban-empty">No offers yet.</p>
+                    </div>
+
+                </section>
+
+                <!-- Rejected -->
+                <section class="kanban-column" data-status="Rejected">
+
+                    <div class="kanban-column-header">
+                        <h3>Rejected</h3>
+                        <span class="kanban-count" id="rejectedColumnCount">0</span>
+                    </div>
+
+                    <div class="kanban-cards" id="rejectedColumn">
+                        <p class="kanban-empty">No rejected applications.</p>
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+        </section>
+
+        <footer class="site-footer">
+        <p>© <span id="currentYear">2026</span> JobTrack. Your career journey, organized.</p>
+        </footer>
+
+        </main>
+
+        </div>
+
+    <!-- Add Application Modal -->
+    <dialog class="job-modal" id="applicationModal">
+
+        <div class="modal-header">
+
+        <div>
+            <p class="eyebrow">NEW APPLICATION</p>
+            <h2>Add Application</h2>
+        </div>
+
+        <button
+            type="button"
+            class="modal-close"
+            id="closeApplicationModal"
+            aria-label="Close application form">
+            ×
+        </button>
+
+        </div>
+
+        <div class="modal-body">
+
+        <form id="applicationForm" class="application-form">
+
+    <div class="form-field">
+        <label for="applicationCompany">Company</label>
+        <input
+            type="text"
+            id="applicationCompany"
+            name="company"
+            required>
+    </div>
+
+    <div class="form-field">
+        <label for="applicationPosition">Position</label>
+        <input
+            type="text"
+            id="applicationPosition"
+            name="position"
+            required>
+    </div>
+
+    <div class="form-field">
+        <label for="applicationLocation">Location</label>
+        <input
+            type="text"
+            id="applicationLocation"
+            name="location"
+            required>
+    </div>
+
+    <div class="form-field">
+        <label for="applicationStatus">Status</label>
+        <select
+            id="applicationStatus"
+            name="status"
+            required>
+            <option value="Saved">Saved</option>
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Offer">Offer</option>
+            <option value="Rejected">Rejected</option>
+        </select>
+    </div>
+
+    <div class="form-field">
+        <label for="applicationDate">Date Applied</label>
+        <input
+            type="date"
+            id="applicationDate"
+            name="date"
+            required>
+    </div>
+
+    <button type="submit" class="button button-primary">
+        Save Application
+    </button>
+
+</form>
+
+</div>
+
+</dialog>
+
+</body>
+</html>

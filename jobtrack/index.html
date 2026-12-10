@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="JobTrack helps you organize job opportunities, manage applications, and track your career journey.">
+    <meta name="author" content="Jonathan Mera">
+
+    <title>Dashboard | JobTrack</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <script src="scripts/main.js" type="module"></script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+<!-- Sidebar Navigation -->
+<aside class="sidebar" id="sidebar">
+
+    <a href="index.html" class="logo">
+        <span class="logo-icon">J</span>
+        <span>JobTrack</span>
+    </a>
+
+    <nav class="sidebar-nav" aria-label="Main navigation">
+
+        <p class="nav-label">WORKSPACE</p>
+
+        <a href="index.html" class="nav-link active" aria-current="page">
+            <span class="nav-icon">▦</span>
+            Dashboard
+        </a>
+
+        <a href="opportunities.html" class="nav-link">
+            <span class="nav-icon">⌕</span>
+            Opportunities
+        </a>
+
+        <a href="applications.html" class="nav-link">
+            <span class="nav-icon">▤</span>
+            My Applications
+        </a>
+
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>Stay organized.</p>
+        <p>Build your future.</p>
+    </div>
+
+</aside>
+
+<!-- Main Content -->
+<main class="main-content">
+
+    <header class="topbar">
+
+        <button
+            class="menu-button"
+            id="menuButton"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="sidebar">
+            ☰
+        </button>
+
+        <div class="breadcrumb">
+            <span>Workspace</span>
+            <span class="breadcrumb-divider">/</span>
+            <strong>Dashboard</strong>
+        </div>
+
+        <div class="topbar-user">
+            <div class="user-avatar" aria-label="User profile">
+                JM
+            </div>
+        </div>
+
+    </header>
+
+    <section class="dashboard-content">
+
+        <!-- Page Introduction -->
+        <div class="page-heading">
+
+            <div>
+                <p class="eyebrow">YOUR CAREER JOURNEY</p>
+                <h1>Dashboard</h1>
+                <p class="page-description">
+                    Keep track of your progress and stay focused on your goals.
+                </p>
+            </div>
+
+            <a href="opportunities.html" class="button button-primary">
+                Explore Opportunities
+            </a>
+
+        </div>
+
+        <!-- Statistics -->
+        <section class="stats-grid" aria-label="Job search statistics">
+
+            <article class="stat-card">
+                <div class="stat-card-header">
+                    <span class="stat-label">Saved Jobs</span>
+                    <span class="stat-icon">☆</span>
+                </div>
+
+                <p class="stat-value" id="savedJobsCount">0</p>
+                <p class="stat-description">Opportunities saved</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-card-header">
+                    <span class="stat-label">Applications</span>
+                    <span class="stat-icon">↗</span>
+                </div>
+
+                <p class="stat-value" id="applicationsCount">0</p>
+                <p class="stat-description">Jobs applied for</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-card-header">
+                    <span class="stat-label">Interviews</span>
+                    <span class="stat-icon">✓</span>
+                </div>
+
+                <p class="stat-value" id="interviewsCount">0</p>
+                <p class="stat-description">Interview opportunities</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-card-header">
+                    <span class="stat-label">Offers</span>
+                    <span class="stat-icon">★</span>
+                </div>
+
+                <p class="stat-value" id="offersCount">0</p>
+                <p class="stat-description">Job offers received</p>
+            </article>
+
+        </section>
+
+        <!-- Dashboard Main Grid -->
+        <div class="dashboard-grid">
+
+            <!-- Application Progress -->
+            <section class="dashboard-panel progress-panel">
+
+                <div class="panel-header">
+                    <div>
+                        <p class="eyebrow">OVERVIEW</p>
+                        <h2>Application Progress</h2>
+                    </div>
+
+                    <a href="applications.html" class="text-link">
+                        View all
+                    </a>
+                </div>
+
+                <div class="progress-list">
+
+                    <div class="progress-item">
+                        <div class="progress-info">
+                            <span>Applied</span>
+                            <strong id="appliedCount">0</strong>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-bar applied-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-info">
+                            <span>Interview</span>
+                            <strong id="interviewProgressCount">0</strong>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-bar interview-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-info">
+                            <span>Offer</span>
+                            <strong id="offerProgressCount">0</strong>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-bar offer-bar"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Quick Actions -->
+            <section class="dashboard-panel quick-actions-panel">
+
+                <div class="panel-header">
+                    <div>
+                        <p class="eyebrow">GET STARTED</p>
+                        <h2>Quick Actions</h2>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+
+                    <a href="opportunities.html" class="action-card">
+                        <span class="action-icon">⌕</span>
+                        <div>
+                            <strong>Find a Job</strong>
+                            <p>Discover new opportunities</p>
+                        </div>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                    <a href="applications.html" class="action-card">
+                        <span class="action-icon">＋</span>
+                        <div>
+                            <strong>Track Application</strong>
+                            <p>Manage your job applications</p>
+                        </div>
+                        <span class="action-arrow">→</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Recent Applications -->
+        <section class="dashboard-panel recent-panel">
+
+            <div class="panel-header">
+                <div>
+                    <p class="eyebrow">YOUR JOB SEARCH</p>
+                    <h2>Recent Applications</h2>
+                </div>
+
+                <a href="applications.html" class="text-link">
+                    View all applications
+                </a>
+            </div>
+
+            <div class="table-wrapper">
+
+                <table class="applications-table">
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Company</th>
+                            <th scope="col">Position</th>
+                            <th scope="col">Date Applied</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recentApplications">
+
+                        <tr>
+                            <td colspan="4" class="empty-state">
+                                No applications yet.
+                                Start exploring opportunities to build your job search.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </section>
+
+    <footer class="site-footer">
+        <p>© <span id="currentYear">2026</span> JobTrack. Your career journey, organized.</p>
+    </footer>
+
+</main>
+
+</div>
+
+</body>
+</html>
+

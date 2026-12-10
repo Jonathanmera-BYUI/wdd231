@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Developer PHP",
+    "company": "NAVA",
+    "location": "Brazil",
+    "type": "Full-time",
+    "description": "Nava is looking for a Junior PHP/Laravel Developer to help develop, maintain, and improve a digital platform, pitching in on new features and ongoing app upgrades.",
+    "url": "https://www.linkedin.com/jobs/view/4494870253/"
+  },
+  {
+    "id": 2,
+    "title": "Frontend Developer",
+    "company": "Mirante Tecnologia", 
+    "location": "Brazil",
+    "type": "Part-time",
+    "description": "Work on the development and evolution of complex front-end applications, ensuring quality, scalability, and good development practices. Participate in architectural decisions, guide developers, and contribute to defining technical standards.",
+    "url": "https://www.linkedin.com/jobs/view/4496629786/"
+  },
+  {
+    "id": 3,
+    "title": "Backend Developer Jr",
+    "company": "Smart NX",
+    "location": "Brazil",
+    "type": "Internship",
+    "description": "Develop, maintain, and evolve APIs and backend services using Node.js.",
+    "url": "https://www.linkedin.com/jobs/view/4490918007/"
+  },
+  {
+    "id": 4,
+    "title": "Junior Software Engineer",
+    "company": "SoftExpert",
+    "location": "United States",
+    "type": "Remote",
+    "description": "Support the development of solutions using Python or Node.js.",
+    "url": "https://www.linkedin.com/jobs/view/4494230154/"
+  },
+  {
+    "id": 5,
+    "title": "Junior Systems Analyst",
+    "company": "Pet Society",
+    "location": "Brazil",
+    "type": "Part-time",
+    "description": "Participate in the development and implementation of new features in existing systems.",
+    "url": "https://www.linkedin.com/jobs/view/4467968391/"
+  },
+  {
+    "id": 6,
+    "title": "Front-End Developer",
+    "company": "WebSnap",
+    "location": "Brazil",
+    "type": "Full-time",
+    "description": "Create dynamic, responsive websites using JavaScript, HTML5, and CSS3.",
+    "url": "https://www.linkedin.com/jobs/view/4460286028/"
+  },
+  {
+    "id": 7,
+    "title": "Front End Web Developer",
+    "company": "Clarity Ventures",
+    "location": "United States",
+    "type": "Remote",
+    "description": "Clarity is seeking a Front-end Web Developer who will be responsible for developing and updating dynamic web sites for our clients. You'll be joining a team that is creative, focused on results, and works together to achieve goals. ",
+    "url": "https://www.linkedin.com/jobs/view/4439055315/"
+  },
+  {
+    "id": 8,
+    "title": "Junior Developer",
+    "company": "Jobbol",
+    "location": "Brazil",
+    "type": "Internship",
+    "description": "Make simple code fixes and help identify bugs and improvements. Take part in basic testing and validation to make sure everything works properly.",
+    "url": "https://www.linkedin.com/jobs/view/4491026955/"
+  },
+  {
+    "id": 9,
+    "title": "Web Analyst",
+    "company": "Peri Software Solutions",
+    "location": "United States",
+    "type": "Full-time",
+    "description": "The Programmer Analysts role is to define, develop, test, analyze, and maintain new software applications in support of the achievement of business requirements.",
+    "url": "https://www.linkedin.com/jobs/view/4405314414/"
+  },
+  {
+    "id": 10,
+    "title": "Full Stack Developer",
+    "company": "Fira Group",
+    "location": "United States",
+    "type": "Remote",
+    "description": "Fira Group is seeking a skilled and motivated Fullstack Developer to join their client's development team for their non-profit organization. This role involves working closely with the dev team to build and enhance internal systems essential for the orgs operations. ",
+    "url": "https://www.linkedin.com/jobs/view/4495473780/"
+  },
+  {
+    "id": 11,
+    "title": "JUNIOR FULL STACK DEVELOPER",
+    "company": "VSolvit",
+    "location": "United States",
+    "type": "Part-time",
+    "description": "Build responsive, user-friendly UI components using HTML5, CSS3, React, and JavaScript/TypeScript. Optimize applications for usability and performance. ",
+    "url": "https://www.linkedin.com/jobs/view/4417353580/"
+  },
+  {
+    "id": 12,
+    "title": "Software/Automation Developer",
+    "company": "Community Bank",
+    "location": "United States",
+    "type": "Full-time",
+    "description": "Designing, building, and maintaining in-house software solutions, automated workflows, and API integrations that connect the Banks internal systems, vendor platforms, and third-party services. ",
+    "url": "https://www.linkedin.com/jobs/view/4495002415/"
+  },
+  {
+    "id": 13,
+    "title": "C and C++ Developer",
+    "company": "Expertise Solutions",
+    "location": "United States",
+    "type": "Internship",
+    "description": "Expertise Solutions is looking for developers who are passionate about writing quality code. You'll be responsible for building robust solutions while maintaining a high technical standard.",
+    "url": "https://www.linkedin.com/jobs/view/4495487694/"
+  },
+  {
+    "id": 14,
+    "title": "Software Engineer PHP - Júnior",
+    "company": "Celcoin",
+    "location": "United States",
+    "type": "Part-time",
+    "description": "Build large-scale and distributed systems, development and maintenance of Web APIs and analyze systems and propose solutions for real problems",
+    "url": "https://www.linkedin.com/jobs/view/4493835606/"
+  },
+  {
+    "id": 15,
+    "title": "Jr. Java Developer",
+    "company": "BeaconFire Inc.",
+    "location": "United States",
+    "type": "Full-time",
+    "description": "Develop scalable web applications using Java 8/17, Spring Boot, SQL, NoSQL, Kafka, RabbitMQ, Angular 2+, React.js, HTML5, CSS, JavaScript, and TypeScript.",
+    "url": "https://www.linkedin.com/jobs/view/4494851958/"
+  }
+]

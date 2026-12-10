@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Review your submitted JobTrack application information.">
+    <meta name="author" content="Jonathan Mera">
+
+    <title>Application Submitted | JobTrack</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <script src="scripts/form-action.js" type="module"></script>
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+    <aside class="sidebar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">J</span>
+            <span>JobTrack</span>
+        </a>
+
+        <nav class="sidebar-nav" aria-label="Main navigation">
+
+            <p class="nav-label">WORKSPACE</p>
+
+            <a href="index.html" class="nav-link">
+                <span class="nav-icon">▦</span>
+                Dashboard
+            </a>
+
+            <a href="opportunities.html" class="nav-link">
+                <span class="nav-icon">⌕</span>
+                Opportunities
+            </a>
+
+            <a href="applications.html" class="nav-link">
+                <span class="nav-icon">▤</span>
+                My Applications
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>Stay organized.</p>
+            <p>Build your future.</p>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div class="breadcrumb">
+                <span>Workspace</span>
+                <span class="breadcrumb-divider">/</span>
+                <strong>Submission Details</strong>
+            </div>
+
+            <div class="topbar-user">
+                <div class="user-avatar" aria-label="User profile">
+                    JM
+                </div>
+            </div>
+
+        </header>
+
+        <section class="dashboard-content">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">APPLICATION DETAILS</p>
+                    <h1>Submission Summary</h1>
+                    <p class="page-description">
+                        Review the information submitted through JobTrack.
+                    </p>
+                </div>
+            </div>
+
+            <section class="dashboard-panel submission-panel">
+
+                <div class="submission-header">
+                    <span class="submission-icon">✓</span>
+
+                    <div>
+                        <h2>Information Received</h2>
+                        <p>Your submitted information is displayed below.</p>
+                    </div>
+                </div>
+
+                <div class="submission-details" id="submissionDetails">
+
+                    <p class="empty-state">
+                        No submission information was found.
+                        Please return and complete the form.
+                    </p>
+
+                </div>
+
+                <div class="submission-actions">
+
+                    <a href="applications.html" class="button button-primary">
+                        View Applications
+                    </a>
+
+                    <a href="opportunities.html" class="button button-secondary">
+                        Explore Jobs
+                    </a>
+
+                </div>
+
+            </section>
+
+        </section>
+
+        <footer class="site-footer">
+            <p>© <span id="currentYear">2026</span> JobTrack. Your career journey, organized.</p>
+        </footer>
+
+    </main>
+
+    </div>
+
+    </body>
+    </html>
